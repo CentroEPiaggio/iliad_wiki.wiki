@@ -15,6 +15,10 @@ Further ROS packages can be addedd manually later.
 
 Follow [Gazebo 8 install guide](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions) to install Gazebo8 alongside ROS Kinetic.
 
+```
+sudo apt-get install ros-kinetic-gazebo8-ros
+```
+
 Check if launching `roscore` and `gazebo` on a terminal, the correct versions have been installed.
 
 # catkin
