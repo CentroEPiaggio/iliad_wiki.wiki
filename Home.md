@@ -25,7 +25,7 @@ sudo apt-get install ros-kinetic-catkin
 
 # Simulation tools
 ```
-sudo apt-get install rviz ros-kinetic-media-export
+sudo apt-get install rviz
 ```
 # ROS packages
 
