@@ -32,8 +32,14 @@ cd ../../qbadmin/src
 make
 ```
 
-Build
+# Build
 ```
 cd ~/catkin_ws
 catkin_make
 ```
+
+# Test
+```
+roslaunch single_lwr_launch single_lwr.launch
+```
+Open `rqt` and try to move the robot around :robot: 
