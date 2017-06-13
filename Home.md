@@ -17,3 +17,14 @@ Follow [Gazebo 8 install guide](http://gazebosim.org/tutorials/?tut=ros_wrapper_
 
 Check if launching `roscore` and `gazebo` on a terminal, the correct versions have been installed.
 
+# catkin
+
+```
+sudo apt-get install ros-kinetic-catkin
+```
+
+# Simulation tools
+```
+sudo apt-get install ros-kinetic-rviz
+```
+
