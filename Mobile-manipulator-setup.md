@@ -24,6 +24,12 @@ cd ..
 git clone https://github.com/manuelbonilla/pisa-iit-soft-hand.git
 cd pisa-iit-soft-hand
 git checkout mb_test
+git submodule init
+git submodule update
+cd hand-tools/qbAPI/src
+make
+cd ../../qbadmin/src
+make
 ```
 
 Build
