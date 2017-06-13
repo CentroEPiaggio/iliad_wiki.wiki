@@ -15,9 +15,6 @@ Further ROS packages can be addedd manually later.
 
 Follow [Gazebo 8 install guide](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions) to install Gazebo8 alongside ROS Kinetic.
 
-```
-sudo apt-get install ros-kinetic-gazebo8-ros
-```
 
 Check if launching `roscore` and `gazebo` on a terminal, the correct versions have been installed.
 
@@ -40,4 +37,9 @@ If it asks for qt5 packages, try installing qt5 from here [Qt5](https://wiki.qt.
 
 ```
 sudo apt-get install ros-kinetic-rqt-plot ros-kinetic-rqt-graph ros-kinetic-rqt-rviz ros-kinetic-rqt-tf-tree 
+```
+
+# Other dependencies
+```
+sudo apt-get install ros-kinetic-gazebo8-ros ros-kinetic-kdl-conversions ros-kinetic-kdl-parser ros-kinetic-forward-command-controller ros-kinetic-tf-conversions 
 ```
