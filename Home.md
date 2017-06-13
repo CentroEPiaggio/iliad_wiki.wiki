@@ -25,6 +25,15 @@ sudo apt-get install ros-kinetic-catkin
 
 # Simulation tools
 ```
-sudo apt-get install rviz
+sudo apt-get install rviz ros-kinetic-media-export
 ```
+# ROS packages
 
+```
+sudo apt-get install ros-kinetic-controller-manager ros-kinetic-joint-state-controller ros-kinetic-joint-trajectory-controller ros-kinetic-rqt ros-kinetic-rqt-controller-manager ros-kinetic-rqt-joint-trajectory-controller ros-kinetic-ros-control ros-kinetic-rqt-gui
+```
+If it asks for qt5 packages, try installing qt5 from here [Qt5](https://wiki.qt.io/Install_Qt_5_on_Ubuntu)
+
+```
+sudo apt-get install ros-kinetic-rqt-plot ros-kinetic-rqt-graph ros-kinetic-rqt-rviz ros-kinetic-rqt-tf-tree 
+```
