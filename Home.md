@@ -25,6 +25,6 @@ sudo apt-get install ros-kinetic-catkin
 
 # Simulation tools
 ```
-sudo apt-get install ros-kinetic-rviz
+sudo apt-get install rviz
 ```
 
