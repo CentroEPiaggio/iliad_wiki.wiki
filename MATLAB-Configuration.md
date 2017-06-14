@@ -9,7 +9,7 @@ roboticsAddons
 
 Install the **Robotics System Toolbox Interface for ROS Custom Messages**. [It takes a while...](http://www.staggeringbeauty.com/)
 
-On MATLAB command prompt:
+Once the toolbox is installed, type on MATLAB command prompt:
 ```
 setup_ros
 ```
