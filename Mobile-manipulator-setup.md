@@ -15,31 +15,28 @@ Clone the repositories
 cd ~/catkin_ws/src/
 git clone https://github.com/manuelbonilla/vito-robot.git
 cd vito-robot
-git checkout vito_clean
-cd ..
-git clone https://github.com/manuelbonilla/kuka-lwr.git
-cd kuka-lwr
-git checkout mb_test
-cd ..
-git clone https://github.com/manuelbonilla/pisa-iit-soft-hand.git
-cd pisa-iit-soft-hand
-git checkout mb_test
+git checkout iliad
 git submodule init
 git submodule update
-cd hand-tools/qbAPI/src
-make
-cd ../../qbadmin/src
-make
+cd pisa-iit-soft-hand/
+git submodule init
+git submodule update
 ```
 
 # Build
 ```
 cd ~/catkin_ws
 catkin_make
+rospack profile
 ```
 
 # Test
+Single arm
 ```
 roslaunch single_lwr_launch single_lwr.launch
+```
+Multiple arms
+```
+roslaunch vito_description display_iliad_mm.launch
 ```
 Open `rqt` and try to move the robot around :robot: 
